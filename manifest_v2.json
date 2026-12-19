@@ -1,0 +1,45 @@
+{
+  "item": {
+    "id": "com.cxbloxorz.quickapp",
+    "restype": "quick_app",
+    "name": "滚动方块",
+    "description": "根据原作Bloxorz的复刻/移植版本。游戏玩法与原作一致，且在此基础上增加上百个关卡，合计160关。",
+    "preview": [
+      "media/无标题17_20261220000628.png",
+      "media/mock_home.png",
+      "media/mock_game.png",
+      "media/mock_select_p6_locked.png",
+      "media/无标题17_20261220005031.png"
+    ],
+    "icon": "media/无标题15_20261220003438.png",
+    "cover": "media/无标题14_20261219222048.png",
+    "author": [
+      {
+        "name": "bandbbs_2052034",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "迟雪的QQ群",
+      "url": "https://qm.qq.com/q/saR6vUEVFe",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.cxbloxorz.quickapp.release.1.1.0.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.cxbloxorz.quickapp.release.1.1.0.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
