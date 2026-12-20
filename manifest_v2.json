@@ -29,17 +29,49 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.cxbloxorz.quickapp.release.1.1.0.rpk",
-      "versionCode": 3
+      "version": "1.1.16",
+      "file_name": "downloads/band9pro.rpk",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.1.16",
+          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.cxbloxorz.quickapp.release.1.1.0.rpk",
-      "versionCode": 3
+      "version": "1.1.16",
+      "file_name": "downloads/band10pro.rpk",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.1.16",
+          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.1.16",
+      "file_name": "downloads/band10.rpk",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.1.16",
+          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1.16",
+      "file_name": "downloads/band11.rpk",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.1.16",
+          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
+        }
+      ]
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
