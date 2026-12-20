@@ -29,10 +29,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.1.16",
+      "version": "1.1.17",
       "file_name": "downloads/band9pro.rpk",
-      "versionCode": 19,
+      "versionCode": 20,
       "updatelogs": [
+        {
+          "version": "1.1.17",
+          "content": "·修复小米手环10和11的显示问题。"
+        },
         {
           "version": "1.1.16",
           "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
@@ -40,10 +44,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.16",
+      "version": "1.1.17",
       "file_name": "downloads/band10pro.rpk",
-      "versionCode": 19,
+      "versionCode": 20,
       "updatelogs": [
+        {
+          "version": "1.1.17",
+          "content": "·修复小米手环10和11的显示问题。"
+        },
         {
           "version": "1.1.16",
           "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
@@ -51,10 +59,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.16",
+      "version": "1.1.17",
       "file_name": "downloads/band10.rpk",
-      "versionCode": 19,
+      "versionCode": 20,
       "updatelogs": [
+        {
+          "version": "1.1.17",
+          "content": "·修复小米手环10和11的显示问题。"
+        },
         {
           "version": "1.1.16",
           "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
@@ -62,10 +74,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.16",
+      "version": "1.1.17",
       "file_name": "downloads/band11.rpk",
-      "versionCode": 19,
+      "versionCode": 20,
       "updatelogs": [
+        {
+          "version": "1.1.17",
+          "content": "·修复小米手环10和11的显示问题。"
+        },
         {
           "version": "1.1.16",
           "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
@@ -73,5 +89,11 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "1.1.17",
+      "strategy": "prompt",
+      "reason": "修复小米手环10和11的显示问题，建议尽快更新。"
+    }
+  }
 }
