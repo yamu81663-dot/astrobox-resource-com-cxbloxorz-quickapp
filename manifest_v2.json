@@ -33,259 +33,178 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/band9pro.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
-        },
-        {
-          "version": "1.1.17",
-          "content": "·修复小米手环10和11的显示问题。"
-        },
-        {
-          "version": "1.1.16",
-          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/band10pro.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
-        },
-        {
-          "version": "1.1.17",
-          "content": "·修复小米手环10和11的显示问题。"
-        },
-        {
-          "version": "1.1.16",
-          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
         }
       ]
     },
     "xmb10": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/band10.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
-        },
-        {
-          "version": "1.1.17",
-          "content": "·修复小米手环10和11的显示问题。"
-        },
-        {
-          "version": "1.1.16",
-          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
         }
       ]
     },
     "xmb11": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/band11.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
-        },
-        {
-          "version": "1.1.17",
-          "content": "·修复小米手环10和11的显示问题。"
-        },
-        {
-          "version": "1.1.16",
-          "content": "·修复了9pro按钮无法点击的问题。\n·适配了小米手环10和11。\n·优化了部分场景的动画。"
         }
       ]
     },
     "xmrw5": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/rw5.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmrw5xring": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/rw5.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmrw6": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/rw6.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/band10.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/band11.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmws3": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/mws3.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmws4xring": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/mws4.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmws441": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/mws4.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmws4": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/mws4.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmws541": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/mws5std.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
-        {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
         }
       ]
     },
     "xmws5": {
-      "version": "1.1.26",
+      "version": "1.1.46",
       "file_name": "downloads/mws5.rpk",
-      "versionCode": 29,
+      "versionCode": 49,
       "updatelogs": [
         {
-          "version": "1.1.26",
+          "version": "1.1.46",
           "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
-        },
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.1.46",
+      "file_name": "downloads/band9.rpk",
+      "versionCode": 49,
+      "updatelogs": [
         {
-          "version": "1.1.24",
-          "content": "·适配了小米手表S系列、红米手表系列\n·增加设置功能\n·优化主页\n·修复部分场景下透视异常的问题"
+          "version": "1.1.46",
+          "content": "·适配了小米手环9\n·增加了自定义方块功能，需配合同步器使用\n·极大幅度减小包体大小"
         }
       ]
     }
