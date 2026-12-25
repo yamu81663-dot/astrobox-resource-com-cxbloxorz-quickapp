@@ -3,15 +3,17 @@
     "id": "com.cxbloxorz.quickapp",
     "restype": "quick_app",
     "name": "滚动方块",
-    "description": "根据原作Bloxorz的复刻/移植版本。游戏玩法与原作一致，且在此基础上增加上百个关卡，合计160关。若游玩时卡顿明显，请前往设置关闭动画。自定义方块外观需使用同步器。",
+    "description": "根据Bloxorz的玩法制作的一款益智游戏。游戏玩法与原作一致，合计500关。若游玩时卡顿明显，请前往设置关闭动画。自定义方块外观需使用同步器。",
     "preview": [
-      "media/Project 3 Copy [192CB9D].gif",
-      "media/Project 3 [9199CB3].gif",
-      "media/Project 3 Copy [E18D698].gif",
-      "media/无标题17_20261220005031.png"
+      "media/无标题17_20261225224338.png",
+      "media/红米手表6_第1关.gif",
+      "media/小米手表S5_41mm_第1关.gif",
+      "media/小米手环10_第1关.gif",
+      "media/小米手环10Pro_第1关.gif",
+      "media/无标题17_20261225223232.png"
     ],
-    "icon": "media/无标题15_20261220003438.png",
-    "cover": "media/无标题14_20261219222048.png",
+    "icon": "media/无标题15_20261225222949.png",
+    "cover": "media/无标题26_20261225231847.png",
     "author": [
       {
         "name": "bandbbs_2052034",
@@ -33,9 +35,9 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band9pro.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -44,9 +46,9 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band10pro.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -55,9 +57,9 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band10.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -66,9 +68,9 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band11.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -77,9 +79,9 @@
       ]
     },
     "xmrw5": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/rw5.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -88,9 +90,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/rw5.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -99,9 +101,9 @@
       ]
     },
     "xmrw6": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/rw6.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -110,9 +112,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band10.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -121,9 +123,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band11.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -132,9 +134,9 @@
       ]
     },
     "xmws3": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/mws3.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -143,9 +145,9 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/mws4.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -154,9 +156,9 @@
       ]
     },
     "xmws441": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/mws4.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -165,9 +167,9 @@
       ]
     },
     "xmws4": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/mws4.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -176,9 +178,9 @@
       ]
     },
     "xmws541": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/mws5std.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -187,9 +189,9 @@
       ]
     },
     "xmws5": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/mws5.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
@@ -198,9 +200,9 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.46",
+      "version": "1.1.61",
       "file_name": "downloads/band9.rpk",
-      "versionCode": 49,
+      "versionCode": 64,
       "updatelogs": [
         {
           "version": "1.1.46",
